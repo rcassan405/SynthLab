@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Exportación WAV PCM y reimportación de patrones JSON.
+- Control gate, transposición y preferencias persistentes.
+- Reproducción más fluida sin reconstruir el secuenciador cada paso.
