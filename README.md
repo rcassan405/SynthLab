@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Transposición musical por tonalidad, aplicada también al WAV.
 - Desplazamiento horizontal del patrón por pasos.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Tres generadores de patrones originales y exportación MIDI estándar con tempo y transposición.
