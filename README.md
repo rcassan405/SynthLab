@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Exportación WAV PCM y reimportación de patrones JSON.
 - Control gate, transposición y preferencias persistentes.
 - Reproducción más fluida sin reconstruir el secuenciador cada paso.
+
+## Novedades v3
+
+- Biblioteca local con cuatro patrones guardables.
+- Transposición musical por tonalidad, aplicada también al WAV.
+- Desplazamiento horizontal del patrón por pasos.
+- Tema claro/oscuro independiente, con preferencia local.
