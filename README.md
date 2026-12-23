@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Tres generadores de patrones originales y exportación MIDI estándar con tempo y transposición.
+
+## Versión 5
+
+Arreglos musicales concatenando hasta 32 patrones guardados, con reproducción de composición original.
+
+Biblioteca de hasta 12 espacios locales: Composiciones y biblioteca de patrones. Carga y deshacer carga.
